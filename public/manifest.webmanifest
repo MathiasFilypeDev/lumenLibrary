@@ -1,0 +1,18 @@
+{
+  "name": "Lumen Livros — Livraria Virtual",
+  "short_name": "Lumen Livros",
+  "description": "E-commerce de livraria virtual mobile-first (PI III • Faculdade Focus).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#FAF8F5",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
